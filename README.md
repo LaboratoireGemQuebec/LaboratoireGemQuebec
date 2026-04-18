@@ -32,6 +32,10 @@ I run an independent gemmological laboratory specializing in the identification,
 - Treatment detection (heat, diffusion, filling, clarity enhancement)
 - Full appraisal letter with market evaluation
 
+## Quality assurance
+
+Every certificate issued by Laboratoire Gem Quebec is guaranteed accurate. Results are verified through a tiered gemmological protocol: refractive index, specific gravity, darkfield and video microscopy as the standard examination, complemented case-by-case by advanced instruments (FTIR, UV-Vis-NIR, Raman, photoluminescence, EDXRF or Micro-CT) based on the stone's requirements. Reports are bilingual, signed by a Graduate Gemologist (GG, GIA) and archived with a unique QR code for independent re-verification.
+
 Accepted payment: major credit cards, USDT and USDC on Polygon.
 
 ## Affiliations
