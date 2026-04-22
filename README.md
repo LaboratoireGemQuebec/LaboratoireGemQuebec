@@ -12,6 +12,7 @@ I run an independent gemmological laboratory specializing in the identification,
 - **Ekati: A Mine Built on Respect** (1998), The Canadian Lapidary. Article on the Ekati diamond mine, the 1997 Environmental Agreement and Indigenous partnerships. DOI: [10.5281/zenodo.19638557](https://doi.org/10.5281/zenodo.19638557). Scanned copy on [Internet Archive](https://archive.org/details/the-canadian-lapidary-article-pierre-lafrance-1998-main).
 - **Le Courrier Laval** (1998), regional feature on the laboratory's early years and international sourcing travels. DOI: [10.5281/zenodo.19638559](https://doi.org/10.5281/zenodo.19638559). Scanned copy on [Internet Archive](https://archive.org/details/courrier-laval-pierre-lafrance-main).
 - **Botswana Didn't Just Protect Its Diamonds** (2026), article on Botswana's diamond governance and the redefinition of diamond value. DOI: [10.5281/zenodo.19638419](https://doi.org/10.5281/zenodo.19638419).
+- **Non-Conformity in Online Marketplace Listings of Coloured Stones** (2026), with Nathalie Thomas (GMFC). Eight-month laboratory verification of 851 coloured stones from 12+ online marketplaces (September 2024 to May 2025). Working paper. DOI: [10.5281/zenodo.19699431](https://doi.org/10.5281/zenodo.19699431).
 
 ## Identifiers
 
