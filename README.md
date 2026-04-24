@@ -22,7 +22,7 @@ I run an independent gemmological laboratory specializing in the identification,
 - Wikidata (Terra Geoidalis Tellurica): [Q139378783](https://www.wikidata.org/wiki/Q139378783)
 - Open Library: [OL16280404A](https://openlibrary.org/authors/OL16280404A)
 - Academia.edu: [PierreLafrance](https://independentresearcher.academia.edu/PierreLafrance)
-- LinkedIn: [pierre-lafrance-gg-](https://www.linkedin.com/in/pierre-lafrance-gg-)
+- LinkedIn: [pierre-lafrance-gg-gia](https://www.linkedin.com/in/pierre-lafrance-gg-gia/)
 
 ## Laboratory services
 
