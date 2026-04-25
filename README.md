@@ -23,6 +23,11 @@ I run an independent gemmological laboratory specializing in the identification,
 - Open Library: [OL16280404A](https://openlibrary.org/authors/OL16280404A)
 - Academia.edu: [PierreLafrance](https://independentresearcher.academia.edu/PierreLafrance)
 - LinkedIn: [pierre-lafrance-gg-gia](https://www.linkedin.com/in/pierre-lafrance-gg-gia/)
+- - ResearchGate (Pierre): [Pierre-Lafrance-2](https://www.researchgate.net/profile/Pierre-Lafrance-2)
+  - - Google Scholar (Pierre): [G6ta8qwAAAAJ](https://scholar.google.com/citations?user=G6ta8qwAAAAJ)
+    - - ORCID (Nathalie Thomas, GMFC): [0009-0001-1992-0988](https://orcid.org/0009-0001-1992-0988)
+      - - Wikidata (Nathalie Thomas): [Q139553381](https://www.wikidata.org/wiki/Q139553381)
+        - - Wikidata (Marketplace paper 2026): [Q139553383](https://www.wikidata.org/wiki/Q139553383)
 
 ## Laboratory services
 
